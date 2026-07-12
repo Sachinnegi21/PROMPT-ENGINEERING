@@ -85,7 +85,7 @@ def call_ollama(prompt: str, system: str):
 
 
 def main() -> None:
-    message = read_input("\nEnter your bug report. Press Enter on an empty line to finish.\n")
+    message = read_input("\nEnter your message. Press Enter on an empty line to finish.\n")
     if not message.strip():
         print("No bug report was provided.")
         return
