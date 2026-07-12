@@ -1,2 +1,1 @@
-
-import urllib.request
+Users cannot upload assignment files.
